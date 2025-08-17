@@ -1,0 +1,1 @@
+lvs {/openlane/designs/bkadder/runs/full4/results/signoff/bkadder.spice bkadder} {/openlane/designs/bkadder/runs/full4/tmp/signoff/34-bkadder.pnl.v bkadder} /home/running_courses/EE671/EE671_46/.volare/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/bkadder/runs/full4/logs/signoff/37-bkadder.lef.lvs.log -json

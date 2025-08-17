@@ -1,0 +1,23 @@
+[INFO]: Run Directory: /openlane/designs/bkadder/runs/full3
+[INFO]: Saving runtime environment...
+[INFO]: Preparing LEF files for the nom corner...
+[INFO]: Preparing LEF files for the min corner...
+[INFO]: Preparing LEF files for the max corner...
+[INFO]: Running Synthesis (log: designs/bkadder/runs/full3/logs/synthesis/1-synthesis.log)...
+[ERROR]: during executing yosys script /openlane/scripts/yosys/synth.tcl
+[ERROR]: Log: designs/bkadder/runs/full3/logs/synthesis/1-synthesis.log
+[ERROR]: Last 10 lines:
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /openlane/designs/bkadder/src/bkadder2.v
+Parsing SystemVerilog input from `/openlane/designs/bkadder/src/bkadder2.v' to AST representation.
+Storing AST representation for module `$abstract\bkadder'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /openlane/designs/bkadder/src/bkadder.v
+/openlane/designs/bkadder/src/bkadder.v:1: ERROR: Re-definition of module `$abstract\bkadder'!
+child process exited abnormally
+
+[ERROR]: Creating issue reproducible...
+[INFO]: Saving runtime environment...
+[INFO]: Reproducible packaged: Please tarball and upload 'designs/bkadder/runs/full3/issue_reproducible' if you're going to submit an issue.

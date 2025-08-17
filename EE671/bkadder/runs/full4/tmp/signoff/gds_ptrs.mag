@@ -1,0 +1,6 @@
+<< properties >>
+string FIXED_BBOX 0 0 16957 19101
+string GDS_END 931690
+string GDS_FILE /openlane/designs/bkadder/runs/full4/results/signoff/bkadder.magic.gds
+string GDS_START 278898
+<< end >>

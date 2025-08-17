@@ -1,0 +1,433 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: _297_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _337_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.01    0.00    0.00    0.00 ^ CLK (in)
+                                         CLK (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+     4    0.03    0.05    0.12    0.12 ^ clkbuf_0_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_CLK (net)
+                  0.05    0.00    0.12 ^ clkbuf_2_3__f_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+    13    0.02    0.05    0.13    0.25 ^ clkbuf_2_3__f_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3__leaf_CLK (net)
+                  0.05    0.00    0.25 ^ _297_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     5    0.01    0.06    0.33    0.58 v _297_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         net43 (net)
+                  0.06    0.00    0.58 v _187_/A (sky130_fd_sc_hd__xor2_1)
+     1    0.00    0.05    0.15    0.73 v _187_/X (sky130_fd_sc_hd__xor2_1)
+                                         _065_ (net)
+                  0.05    0.00    0.73 v _191_/A (sky130_fd_sc_hd__or4_1)
+     2    0.00    0.09    0.52    1.25 v _191_/X (sky130_fd_sc_hd__or4_1)
+                                         _069_ (net)
+                  0.09    0.00    1.25 v _216_/B_N (sky130_fd_sc_hd__and4bb_1)
+     5    0.01    0.11    0.33    1.58 ^ _216_/X (sky130_fd_sc_hd__and4bb_1)
+                                         _087_ (net)
+                  0.11    0.00    1.58 ^ _227_/D (sky130_fd_sc_hd__and4_1)
+     5    0.01    0.12    0.25    1.83 ^ _227_/X (sky130_fd_sc_hd__and4_1)
+                                         _095_ (net)
+                  0.12    0.00    1.83 ^ _236_/D (sky130_fd_sc_hd__and4_1)
+     5    0.01    0.12    0.25    2.09 ^ _236_/X (sky130_fd_sc_hd__and4_1)
+                                         _101_ (net)
+                  0.12    0.00    2.09 ^ _245_/D (sky130_fd_sc_hd__and4_1)
+     6    0.01    0.15    0.28    2.36 ^ _245_/X (sky130_fd_sc_hd__and4_1)
+                                         _107_ (net)
+                  0.15    0.00    2.36 ^ _254_/D (sky130_fd_sc_hd__and4_1)
+     6    0.01    0.15    0.28    2.64 ^ _254_/X (sky130_fd_sc_hd__and4_1)
+                                         _113_ (net)
+                  0.15    0.00    2.64 ^ _263_/D (sky130_fd_sc_hd__and4_1)
+     6    0.01    0.15    0.28    2.92 ^ _263_/X (sky130_fd_sc_hd__and4_1)
+                                         _119_ (net)
+                  0.15    0.00    2.92 ^ _272_/D (sky130_fd_sc_hd__and4_1)
+     1    0.00    0.05    0.19    3.12 ^ _272_/X (sky130_fd_sc_hd__and4_1)
+                                         _125_ (net)
+                  0.05    0.00    3.12 ^ _273_/A (sky130_fd_sc_hd__buf_2)
+     9    0.02    0.13    0.17    3.28 ^ _273_/X (sky130_fd_sc_hd__buf_2)
+                                         _126_ (net)
+                  0.13    0.00    3.28 ^ _279_/C (sky130_fd_sc_hd__nand3_2)
+     5    0.01    0.09    0.11    3.40 v _279_/Y (sky130_fd_sc_hd__nand3_2)
+                                         _130_ (net)
+                  0.09    0.00    3.40 v _295_/A2 (sky130_fd_sc_hd__o311a_1)
+     1    0.00    0.05    0.33    3.72 v _295_/X (sky130_fd_sc_hd__o311a_1)
+                                         _041_ (net)
+                  0.05    0.00    3.72 v _337_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  3.72   data arrival time
+
+                         10.00   10.00   clock core_clock (rise edge)
+                          0.00   10.00   clock source latency
+     1    0.01    0.00    0.00   10.00 ^ CLK (in)
+                                         CLK (net)
+                  0.00    0.00   10.00 ^ clkbuf_0_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+     4    0.03    0.05    0.12   10.12 ^ clkbuf_0_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_CLK (net)
+                  0.05    0.00   10.12 ^ clkbuf_2_1__f_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+     9    0.02    0.05    0.13   10.25 ^ clkbuf_2_1__f_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_1__leaf_CLK (net)
+                  0.05    0.00   10.25 ^ _337_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                          0.00   10.25   clock reconvergence pessimism
+                         -0.11   10.14   library setup time
+                                 10.14   data required time
+-----------------------------------------------------------------------------
+                                 10.14   data required time
+                                 -3.72   data arrival time
+-----------------------------------------------------------------------------
+                                  6.42   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+max slew violations count Typical: 0
+max fanout violations count Typical: 0
+max cap violations count Typical: 0
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 259 unannotated drivers.
+ CLK
+ input_text[0]
+ input_text[1]
+ input_text[2]
+ input_text[3]
+ input_text[4]
+ input_text[5]
+ input_text[6]
+ input_text[7]
+ reset
+ _148_/X
+ _149_/X
+ _150_/Y
+ _151_/Y
+ _152_/X
+ _153_/Y
+ _154_/Y
+ _155_/X
+ _156_/X
+ _157_/X
+ _158_/X
+ _159_/Y
+ _160_/X
+ _161_/Y
+ _162_/X
+ _163_/X
+ _164_/Y
+ _165_/X
+ _166_/Y
+ _167_/X
+ _168_/Y
+ _169_/X
+ _170_/X
+ _171_/Y
+ _172_/X
+ _173_/X
+ _174_/Y
+ _175_/X
+ _176_/X
+ _177_/Y
+ _178_/X
+ _179_/Y
+ _180_/X
+ _181_/X
+ _182_/X
+ _183_/X
+ _184_/X
+ _185_/X
+ _186_/X
+ _187_/X
+ _188_/X
+ _189_/X
+ _190_/X
+ _191_/X
+ _192_/Y
+ _193_/X
+ _194_/Y
+ _195_/Y
+ _196_/X
+ _197_/Y
+ _198_/Y
+ _199_/Y
+ _200_/X
+ _201_/X
+ _202_/X
+ _203_/X
+ _204_/X
+ _205_/X
+ _206_/X
+ _207_/Y
+ _208_/Y
+ _209_/X
+ _210_/X
+ _211_/X
+ _212_/X
+ _213_/Y
+ _214_/X
+ _215_/X
+ _216_/X
+ _217_/X
+ _218_/X
+ _219_/X
+ _220_/X
+ _221_/X
+ _222_/Y
+ _223_/Y
+ _224_/X
+ _225_/Y
+ _226_/Y
+ _227_/X
+ _228_/Y
+ _229_/Y
+ _230_/X
+ _231_/Y
+ _232_/Y
+ _233_/X
+ _234_/Y
+ _235_/Y
+ _236_/X
+ _237_/Y
+ _238_/Y
+ _239_/X
+ _240_/X
+ _241_/X
+ _242_/X
+ _243_/Y
+ _244_/Y
+ _245_/X
+ _246_/Y
+ _247_/Y
+ _248_/Y
+ _249_/Y
+ _250_/X
+ _251_/X
+ _252_/X
+ _253_/X
+ _254_/X
+ _255_/Y
+ _256_/Y
+ _257_/Y
+ _258_/Y
+ _259_/X
+ _260_/X
+ _261_/X
+ _262_/X
+ _263_/X
+ _264_/Y
+ _265_/Y
+ _266_/Y
+ _267_/Y
+ _268_/X
+ _269_/X
+ _270_/X
+ _271_/X
+ _272_/X
+ _273_/X
+ _274_/Y
+ _275_/Y
+ _276_/Y
+ _277_/Y
+ _278_/X
+ _279_/Y
+ _280_/X
+ _281_/X
+ _282_/Y
+ _283_/X
+ _284_/X
+ _285_/Y
+ _286_/X
+ _287_/X
+ _288_/X
+ _289_/Y
+ _290_/X
+ _291_/X
+ _292_/Y
+ _293_/X
+ _294_/X
+ _295_/X
+ _296_/Q
+ _297_/Q
+ _298_/Q
+ _299_/Q
+ _300_/Q
+ _301_/Q
+ _302_/Q
+ _303_/Q
+ _304_/Q
+ _305_/Q
+ _306_/Q
+ _307_/Q
+ _308_/Q
+ _309_/Q
+ _310_/Q
+ _311_/Q
+ _312_/Q
+ _313_/Q
+ _314_/Q
+ _315_/Q
+ _316_/Q
+ _317_/Q
+ _318_/Q
+ _319_/Q
+ _320_/Q
+ _321_/Q
+ _322_/Q
+ _323_/Q
+ _324_/Q
+ _325_/Q
+ _326_/Q
+ _327_/Q
+ _328_/Q
+ _329_/Q
+ _330_/Q
+ _331_/Q
+ _332_/Q
+ _333_/Q
+ _334_/Q
+ _335_/Q
+ _336_/Q
+ _337_/Q
+ clkbuf_0_CLK/X
+ clkbuf_2_0__f_CLK/X
+ clkbuf_2_1__f_CLK/X
+ clkbuf_2_2__f_CLK/X
+ clkbuf_2_3__f_CLK/X
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ input1/X
+ input2/X
+ input3/X
+ input4/X
+ input5/X
+ input6/X
+ input7/X
+ input8/X
+ input9/X
+ output10/X
+ output11/X
+ output12/X
+ output13/X
+ output14/X
+ output15/X
+ output16/X
+ output17/X
+ output18/X
+ output19/X
+ output20/X
+ output21/X
+ output22/X
+ output23/X
+ output24/X
+ output25/X
+ output26/X
+ output27/X
+ output28/X
+ output29/X
+ output30/X
+ output31/X
+ output32/X
+ output33/X
+ output34/X
+ output35/X
+ output36/X
+ output37/X
+ output38/X
+ output39/X
+ output40/X
+ output41/X
+ output42/X
+ output43/X
+ output44/X
+ output45/X
+ output46/X
+ output47/X
+ output48/X
+ output49/X
+ output50/X
+ output51/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 9 input ports missing set_input_delay.
+  input_text[0]
+  input_text[1]
+  input_text[2]
+  input_text[3]
+  input_text[4]
+  input_text[5]
+  input_text[6]
+  input_text[7]
+  reset
+Warning: There are 42 unconstrained endpoints.
+  RST
+  count[0]
+  count[10]
+  count[11]
+  count[12]
+  count[13]
+  count[14]
+  count[15]
+  count[16]
+  count[17]
+  count[18]
+  count[19]
+  count[1]
+  count[20]
+  count[21]
+  count[22]
+  count[23]
+  count[24]
+  count[25]
+  count[26]
+  count[27]
+  count[28]
+  count[29]
+  count[2]
+  count[30]
+  count[31]
+  count[3]
+  count[4]
+  count[5]
+  count[6]
+  count[7]
+  count[8]
+  count[9]
+  current_character[0]
+  current_character[1]
+  current_character[2]
+  current_character[3]
+  current_character[4]
+  current_character[5]
+  current_character[6]
+  current_character[7]
+  stop

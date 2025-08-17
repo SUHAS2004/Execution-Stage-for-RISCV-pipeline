@@ -1,0 +1,19 @@
+Design Name: counter
+Run Directory: /openlane/designs/counter/runs/full_guide
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/counter/runs/full_guide/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/counter/runs/full_guide/logs/signoff/38-counter.lef.lvs.log
+Number of nets: 261                        |Number of nets: 261                        
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/counter/runs/full_guide/logs/signoff/41-arc.log
+Pin violations: 0
+Net violations: 0

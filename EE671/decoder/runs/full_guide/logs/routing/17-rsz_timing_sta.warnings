@@ -1,0 +1,20 @@
+[WARNING GRT-0026] Missing route to pin _645_/S0.
+[WARNING GRT-0026] Missing route to pin _538_/X.
+[WARNING GRT-0026] Missing route to pin _552_/S1.
+[WARNING GRT-0026] Missing route to pin _551_/S1.
+[WARNING GRT-0026] Missing route to pin _540_/X.
+[WARNING GRT-0026] Missing route to pin _654_/S1.
+[WARNING GRT-0026] Missing route to pin _645_/S1.
+[WARNING GRT-0026] Missing route to pin _645_/X.
+[WARNING GRT-0026] Missing route to pin _654_/X.
+[WARNING GRT-0026] Missing route to pin _498_/B.
+[WARNING GRT-0026] Missing route to pin _551_/A3.
+[WARNING GRT-0026] Missing route to pin _551_/A0.
+[WARNING GRT-0026] Missing route to pin _645_/A3.
+[WARNING GRT-0026] Missing route to pin _551_/A1.
+[WARNING GRT-0026] Missing route to pin _654_/A1.
+[WARNING GRT-0026] Missing route to pin _552_/A0.
+[WARNING GRT-0026] Missing route to pin _654_/A0.
+Warning: There are 54 input ports missing set_input_delay.
+Warning: There are 31 unconstrained endpoints.
+[WARNING] Did not save OpenROAD database!

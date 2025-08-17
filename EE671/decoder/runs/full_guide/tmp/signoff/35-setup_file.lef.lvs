@@ -1,0 +1,1 @@
+lvs {/openlane/designs/decoder/runs/full_guide/results/signoff/decoder.spice decoder} {/openlane/designs/decoder/runs/full_guide/tmp/signoff/32-decoder.pnl.v decoder} /home/running_courses/EE671/EE671_46/.volare/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/decoder/runs/full_guide/logs/signoff/35-decoder.lef.lvs.log -json
